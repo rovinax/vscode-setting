@@ -1,0 +1,8 @@
+{
+    "files.autoSave": "onFocusChange",
+    "editor.mouseWheelZoom": true,
+    "workbench.iconTheme": "vscode-icons",
+    "workbench.colorTheme": "Hard Hacker Darker",
+    "editor.fontFamily": "Iosevka, monospace",
+    "fonted.font": "Iosevka"
+}

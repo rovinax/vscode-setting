@@ -1,0 +1,6 @@
+aaron-bond.better-comments
+degreat.fonted
+hardhacker.hard-hacker-theme
+sirmspencer.vscode-autohide
+spacebox.spacebox-ui
+vscode-icons-team.vscode-icons
